@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Argus · Todos los equipos de su empresa, vigilados en un solo panel | Tecnología Naranja Digital</title>
-<meta name="description" content="Argus vigila los computadores, servidores, firewalls y sitios web de su empresa: actualizaciones, vulnerabilidades, ataques, protección, hardware y productividad en un solo panel. Planes Estándar y Profesional.">
+<meta name="description" content="Argus vigila los computadores, servidores, firewalls, internet y sitios web de su empresa y le deja actuar desde el mismo panel: actualizaciones, vulnerabilidades, ataques, protección, hardware y productividad. Planes Estándar, Profesional y Experto.">
 <meta property="og:title" content="Argus · Todos los equipos de su empresa, vigilados en un solo panel">
 <meta property="og:description" content="Actualizaciones, vulnerabilidades, ataques, protección y productividad de todo su parque de equipos, en un solo lugar.">
 <meta property="og:type" content="website">
@@ -148,7 +148,7 @@ section { padding: 88px 0; }
 .integra span { border: 1px solid var(--linea); background: var(--tarjeta); border-radius: 99px; padding: 8px 16px; font-size: .9rem; color: var(--tenue); }
 
 /* Planes. */
-.planes { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; margin-top: 46px; align-items: stretch; }
+.planes { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; margin-top: 46px; align-items: stretch; }
 .plan { background: var(--tarjeta); border: 1px solid var(--linea); border-radius: 18px; padding: 32px; display: flex; flex-direction: column; position: relative; }
 .plan.destacado { border: 2px solid var(--naranja); background: linear-gradient(180deg, rgba(236, 130, 0, .1), var(--tarjeta) 42%); }
 .plan .cinta { position: absolute; top: -13px; right: 26px; background: var(--naranja); color: #fff; font: 700 .72rem/1 "DM Sans", sans-serif; letter-spacing: .08em; text-transform: uppercase; padding: 7px 12px; border-radius: 99px; }
@@ -162,10 +162,10 @@ section { padding: 88px 0; }
 .plan li b { color: var(--texto); }
 .plan li.mas::before { content: "+"; color: var(--naranja); font-size: 1.15rem; line-height: 1.3; }
 .tabla-caja { margin-top: 36px; overflow-x: auto; border: 1px solid var(--linea); border-radius: var(--radio); }
-table { width: 100%; border-collapse: collapse; min-width: 560px; font-size: .95rem; }
+table { width: 100%; border-collapse: collapse; min-width: 620px; font-size: .95rem; }
 th, td { padding: 13px 18px; text-align: left; border-bottom: 1px solid var(--linea); }
 th { font: 600 .95rem/1 Outfit, sans-serif; background: var(--tarjeta-2); }
-td:nth-child(n+2), th:nth-child(n+2) { text-align: center; width: 150px; }
+td:nth-child(n+2), th:nth-child(n+2) { text-align: center; width: 120px; }
 tr:last-child td { border-bottom: 0; }
 td.si { color: var(--verde); font-weight: 700; } td.no { color: var(--apagado); }
 tr.grupo td { background: #121A21; color: var(--naranja); font: 600 .78rem/1 "DM Sans", sans-serif; letter-spacing: .1em; text-transform: uppercase; text-align: left; }
@@ -241,6 +241,7 @@ footer a:hover { color: var(--naranja); }
             <a href="#vigila">Qué vigila</a>
             <a href="#seguridad">Seguridad</a>
             <a href="#productividad">Productividad</a>
+            <a href="#responde">Responder</a>
             <a href="#profesional">Profesional</a>
             <a href="#planes">Planes</a>
             <a href="#preguntas">Preguntas</a>
@@ -261,7 +262,7 @@ footer a:hover { color: var(--naranja); }
         <div>
             <span class="etiqueta">Monitoreo de equipos para empresas</span>
             <h1>Todos los equipos de su empresa, <span class="naranja">vigilados</span> en un solo panel.</h1>
-            <p class="sub">Argus revisa cada computador, servidor, firewall y sitio web y le dice, en lenguaje claro, qué está en riesgo, qué hay que actualizar y qué le está costando tiempo a su equipo.</p>
+            <p class="sub">Argus revisa cada computador, servidor, firewall y sitio web y le dice, en lenguaje claro, qué está en riesgo, qué hay que actualizar y qué le está costando tiempo a su equipo. Y cuando algo pasa, le deja actuar desde el mismo panel.</p>
             <div class="acciones">
                 <a class="boton principal" href="https://wa.me/573193164027?text=Hola%2C%20quiero%20una%20demostraci%C3%B3n%20de%20Argus" target="_blank" rel="noopener">Solicitar una demostración</a>
                 <a class="boton borde" href="#video"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Ver el video</a>
@@ -538,7 +539,7 @@ footer a:hover { color: var(--naranja); }
                         <div class="t" style="--c: var(--morado)">
                             <h4>Inteligencia artificial en la empresa</h4>
                             <div class="servicio"><i class="interruptor"></i><b>Asistente autorizado por la empresa</b><span>18 equipos</span></div>
-                            <div class="servicio"><i class="interruptor si"></i><b>Chat de IA público</b><span>bloqueado · 9 intentos</span></div>
+                            <div class="servicio"><i class="interruptor si"></i><b>Chat de IA público</b><span>bloqueado en todo el equipo</span></div>
                             <div class="servicio"><i class="interruptor si"></i><b>Generador de imágenes</b><span>bloqueado</span></div>
                             <div class="servicio"><i class="interruptor"></i><b>Asistente de programación</b><span>3 equipos</span></div>
                             <small>2 servicios bloqueados · 1 equipo exento (Gerencia)</small>
@@ -547,6 +548,92 @@ footer a:hover { color: var(--naranja); }
                 </div>
                 <p class="demo">Datos de demostración.</p>
             </div>
+        </div>
+    </div>
+</section>
+
+<!-- Responder -->
+<section id="responde" class="franja">
+    <div class="contenedor">
+        <div class="bloque">
+            <div class="ver">
+                <span class="etiqueta">Responder, no solo vigilar</span>
+                <h2>Cuando algo pasa, actúe desde Argus</h2>
+                <p class="sub" style="margin-top:14px">Ver el problema es la mitad del trabajo. Desde la ficha de cada equipo, quien tiene permiso lo resuelve sin desplazarse ni instalar nada más.</p>
+                <ul class="puntos">
+                    <li><span><b>Aislar un equipo con un clic.</b> Si un computador parece comprometido, queda sin red salvo Argus y el soporte remoto, aunque tenga otro antivirus o firewall. Se devuelve igual de fácil.</span></li>
+                    <li><span><b>Incidentes ordenados.</b> Lo que detectan el antivirus, el firewall y Windows se agrupa en incidentes con lo que pasó, en qué equipo y qué hacer.</span></li>
+                    <li><span><b>Actualizar a distancia.</b> Firmas del antivirus y actualizaciones críticas y de seguridad de Windows, sin esperar a que el usuario lo haga.</span></li>
+                    <li><span><b>Mantenimiento del equipo.</b> Limpieza, revisión del disco y reparación de Windows por pasos, con el resultado de cada uno.</span></li>
+                    <li><span><b>Rendimiento en vivo.</b> Procesador, memoria, discos, red y los programas que más consumen, moviéndose segundo a segundo como en el Monitor de rendimiento.</span></li>
+                </ul>
+            </div>
+            <div class="ver">
+                <div class="maqueta" role="img" aria-label="Incidente de seguridad con el botón para aislar el equipo y el rendimiento en vivo, con datos de demostración">
+                    <div class="maqueta-cuerpo">
+                        <div class="t" style="--c: var(--rojo)">
+                            <h4>Incidente · PORTATIL-VENTAS-07</h4>
+                            <div class="lista">
+                                <div><b>El antivirus detuvo un programa sospechoso</b><span>hace 12 min · 2 intentos</span></div>
+                                <div style="--c: var(--ambar)"><b>Conexiones a un sitio desconocido</b><span>FIREWALL-PRINCIPAL · bloqueadas</span></div>
+                            </div>
+                            <div class="servicio" style="margin-top:10px"><b>Equipo</b><span class="pastilla" style="--c: var(--rojo); margin-left:auto">● Aislado de la red</span></div>
+                        </div>
+                        <div class="t" style="--c: var(--azul)">
+                            <h4>Rendimiento en vivo · SRV-ARCHIVOS</h4>
+                            <svg viewBox="0 0 300 70" preserveAspectRatio="none" style="width:100%;height:70px;display:block" aria-hidden="true">
+                                <polygon points="0,70 0,52 20,48 40,55 60,40 80,44 100,30 120,36 140,22 160,28 180,18 200,32 220,26 240,38 260,30 280,34 300,24 300,70" fill="#4C9AFF" fill-opacity=".14"/>
+                                <polyline points="0,52 20,48 40,55 60,40 80,44 100,30 120,36 140,22 160,28 180,18 200,32 220,26 240,38 260,30 280,34 300,24" fill="none" stroke="#4C9AFF" stroke-width="2"/>
+                            </svg>
+                            <small><span style="color:var(--rojo)">●</span> En vivo · CPU 64 % · lo que más usa: copia de seguridad</small>
+                        </div>
+                    </div>
+                </div>
+                <p class="demo">Datos de demostración.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Más que computadores -->
+<section id="mas">
+    <div class="contenedor">
+        <div class="centro ver">
+            <span class="etiqueta">Más que computadores</span>
+            <h2>Todo lo que mantiene trabajando a su empresa</h2>
+            <p class="sub" style="margin-top:14px">La red, el teléfono y la historia de cada equipo también se vigilan desde el mismo panel.</p>
+        </div>
+        <div class="rejilla">
+            <article class="tarjeta ver" style="--c: var(--azul)">
+                <div class="icono"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9a15 15 0 0120 0M5 12.5a10 10 0 0114 0M8.5 16a5 5 0 017 0"/><circle cx="12" cy="19.5" r="1"/></svg></div>
+                <h3>Internet de cada sede</h3>
+                <p>Mide la línea de cada sede cada minuto: cuándo se cayó, por cuánto tiempo y qué tan rápida es, para reclamarle al proveedor con datos o decidir un segundo canal.</p>
+            </article>
+            <article class="tarjeta ver" style="--c: var(--rojo)">
+                <div class="icono"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8a6 6 0 00-12 0c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.7 21a2 2 0 01-3.4 0"/></svg></div>
+                <h3>Aviso si una sede se cae</h3>
+                <p>Si una sede deja de responder 10 minutos, o un servidor 15, le llega un correo. No se entera por la llamada de un empleado.</p>
+            </article>
+            <article class="tarjeta ver" style="--c: var(--naranja)">
+                <div class="icono"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="6" rx="1.5"/><rect x="3" y="13" width="18" height="6" rx="1.5"/><path d="M7 8h.01M7 16h.01"/></svg></div>
+                <h3>Firewall administrado desde Argus</h3>
+                <p>Entre a la consola de su firewall a través de Argus, sin dejar su administración abierta a internet: un ataque menos por donde entrar.</p>
+            </article>
+            <article class="tarjeta ver" style="--c: var(--verde)">
+                <div class="icono"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3.1 19.5 19.5 0 01-6-6A19.8 19.8 0 012.1 4.2 2 2 0 014.1 2h3a2 2 0 012 1.7c.1 1 .4 1.9.7 2.8a2 2 0 01-.5 2.1L8 9.9a16 16 0 006 6l1.3-1.3a2 2 0 012.1-.4c.9.3 1.8.6 2.8.7a2 2 0 011.7 2z"/></svg></div>
+                <h3>Central telefónica</h3>
+                <p>Revisa que la central esté en línea, que sus troncales respondan y que su versión siga teniendo soporte, para que nadie se quede sin teléfono sin saberlo.</p>
+            </article>
+            <article class="tarjeta ver" style="--c: var(--morado)">
+                <div class="icono"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 018 0v4"/></svg></div>
+                <h3>Claves de BitLocker</h3>
+                <p>Las claves de recuperación de los discos cifrados se guardan solas y cifradas en Argus. Si un equipo las pide, no hay que buscarlas.</p>
+            </article>
+            <article class="tarjeta ver" style="--c: var(--ambar)">
+                <div class="icono"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 016.5 17H20V3H6.5A2.5 2.5 0 004 5.5v14z"/><path d="M8 7h8M8 11h6"/></svg></div>
+                <h3>Hoja de vida de cada equipo</h3>
+                <p>Cambios de hardware, reparaciones, entregas y fotos, en orden. Lo que detecta Argus se anota solo; lo demás lo agrega su técnico.</p>
+            </article>
         </div>
     </div>
 </section>
@@ -596,6 +683,59 @@ footer a:hover { color: var(--naranja); }
                 </div>
             </article>
         </div>
+        <div class="rejilla" style="margin-top:16px">
+            <article class="tarjeta ver" style="--c: var(--verde)">
+                <div class="icono"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3 8-8"/><path d="M20 12v7a2 2 0 01-2 2H6a2 2 0 01-2-2V5a2 2 0 012-2h9"/></svg></div>
+                <h3>Cumplimiento</h3>
+                <p>Cada empleado acepta las reglas de seguridad de la empresa en su propio equipo, con nombre y documento. La evidencia queda lista para BASC, OEA o una auditoría.</p>
+            </article>
+            <article class="tarjeta ver" style="--c: var(--ambar)">
+                <div class="icono"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/></svg></div>
+                <h3>Costos de TI</h3>
+                <p>Presupuesto de tecnología y licencias, como Microsoft 365, con lo que dicen las facturas: cuánto cuesta cada cosa, por empresa y por mes.</p>
+            </article>
+            <article class="tarjeta ver" style="--c: var(--morado)">
+                <div class="icono"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3M8 11h6M11 8v6"/></svg></div>
+                <h3>Análisis con IA</h3>
+                <p>Los registros de eventos de Windows, los ataques y el rendimiento de un equipo, explicados en español: qué pasó, qué tan grave es y qué hacer.</p>
+            </article>
+        </div>
+    </div>
+</section>
+
+<!-- Experto -->
+<section id="experto">
+    <div class="contenedor">
+        <div class="bloque">
+            <div class="ver">
+                <span class="etiqueta">Plan Experto</span>
+                <h2>Nadie es administrador de su equipo sin que usted lo decida</h2>
+                <p class="sub" style="margin-top:14px">La mayoría de los ataques necesitan permisos de administrador. El plan Experto suma a todo lo de Profesional el control de esos permisos en cada computador.</p>
+                <ul class="puntos">
+                    <li><span><b>Política de administradores.</b> Usted dice quién puede ser administrador. Si alguien más lo es, Argus lo pasa a usuario estándar sin interrumpir su trabajo, y si se vuelve a poner, lo corrige.</span></li>
+                    <li><span><b>Excepciones con nombre propio.</b> Para la persona o el equipo que de verdad lo necesita, y se pueden quitar en cualquier momento.</span></li>
+                    <li><span><b>Cuenta de emergencia.</b> Cada equipo tiene una cuenta de administrador propia de Argus, con una contraseña distinta que cambia sola. Su técnico la consulta cuando la necesita.</span></li>
+                    <li><span><b>Todo registrado.</b> Quién pasó a estándar, cuándo y quién devolvió un permiso, en la auditoría.</span></li>
+                </ul>
+            </div>
+            <div class="ver">
+                <div class="maqueta" role="img" aria-label="Administradores de los equipos con datos de demostración">
+                    <div class="maqueta-cuerpo">
+                        <div class="t" style="--c: var(--verde)">
+                            <h4>Administradores · Empresa Demo S.A.S.</h4>
+                            <div class="servicio"><b>Política</b><span class="pastilla" style="--c: var(--verde); margin-left:auto">● Activa en 46 equipos</span></div>
+                            <div class="servicio"><b>Cuenta de emergencia</b><span>Contraseña distinta por equipo</span></div>
+                            <div class="lista" style="margin-top:8px">
+                                <div style="--c: var(--verde)"><b>PC-CONTABILIDAD-02 · ventas</b><span>pasó a estándar · 09:12</span></div>
+                                <div style="--c: var(--verde)"><b>PORTATIL-VENTAS-07 · auxiliar</b><span>pasó a estándar · 09:14</span></div>
+                                <div style="--c: var(--ambar)"><b>PC-DISENO-01 · diseñador</b><span>excepción autorizada</span></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <p class="demo">Datos de demostración.</p>
+            </div>
+        </div>
     </div>
 </section>
 
@@ -623,18 +763,19 @@ footer a:hover { color: var(--naranja); }
         <div class="centro ver">
             <span class="etiqueta">Planes</span>
             <h2>Elija cómo quiere cuidar sus equipos</h2>
-            <p class="sub" style="margin-top:14px">Los dos planes vigilan todo su parque. El Profesional le agrega las herramientas para atender a sus usuarios.</p>
+            <p class="sub" style="margin-top:14px">Los tres planes vigilan todo su parque y le dejan actuar. El Profesional suma la atención a sus usuarios y el Experto, el control de los administradores.</p>
         </div>
         <div class="planes">
             <div class="plan ver">
                 <h3>Estándar</h3>
-                <p class="para">Para saber, todos los días, cómo están sus equipos y qué hay que hacer.</p>
+                <p class="para">Para saber, todos los días, cómo están sus equipos y resolver lo urgente.</p>
                 <div class="precio">Precio según el número de equipos<small>Solicite su cotización sin compromiso.</small></div>
                 <ul>
-                    <li><span><b>Panel completo</b> de computadores, servidores, firewalls y sitios web</span></li>
+                    <li><span><b>Panel completo</b> de computadores, servidores, firewalls, internet y sitios web</span></li>
                     <li><span><b>Actualizaciones, fin de soporte y vulnerabilidades</b> que se están atacando</span></li>
                     <li><span><b>Protección:</b> antivirus, cifrado, firewall y copias de seguridad</span></li>
-                    <li><span><b>Ataques</b> de las últimas 24 horas</span></li>
+                    <li><span><b>Ataques e incidentes,</b> y aislar un equipo con un clic</span></li>
+                    <li><span><b>Actualizar, dar mantenimiento y medir el rendimiento</b> a distancia</span></li>
                     <li><span><b>Hardware, experiencia, tiempo perdido y vida útil</b></span></li>
                     <li><span><b>Control de inteligencia artificial</b></span></li>
                     <li><span><b>Alertas, resumen semanal e informe mensual</b> en PDF</span></li>
@@ -643,7 +784,7 @@ footer a:hover { color: var(--naranja); }
                 <a class="boton borde" href="https://wa.me/573193164027?text=Hola%2C%20quiero%20cotizar%20Argus%20Est%C3%A1ndar" target="_blank" rel="noopener">Cotizar Estándar</a>
             </div>
             <div class="plan destacado ver">
-                <span class="cinta">El más completo</span>
+                <span class="cinta">Recomendado</span>
                 <h3>Profesional</h3>
                 <p class="para">Para vigilar y, además, atender a sus usuarios desde el mismo lugar.</p>
                 <div class="precio">Precio según el número de equipos<small>Incluye todo lo del plan Estándar.</small></div>
@@ -652,29 +793,59 @@ footer a:hover { color: var(--naranja); }
                     <li class="mas"><span><b>Mesa de ayuda</b> desde el equipo de cada empleado, con capturas y seguimiento de casos</span></li>
                     <li class="mas"><span><b>Soporte remoto</b> con un clic, contraseña gestionada y cada conexión registrada</span></li>
                     <li class="mas"><span><b>Asistente de IA</b> que responde preguntas sobre sus equipos</span></li>
+                    <li class="mas"><span><b>Análisis con IA</b> de eventos, ataques y rendimiento</span></li>
+                    <li class="mas"><span><b>Cumplimiento:</b> reglas de seguridad aceptadas en cada equipo</span></li>
+                    <li class="mas"><span><b>Costos de TI</b> y licencias</span></li>
                 </ul>
                 <a class="boton principal" href="https://wa.me/573193164027?text=Hola%2C%20quiero%20cotizar%20Argus%20Profesional" target="_blank" rel="noopener">Cotizar Profesional</a>
+            </div>
+            <div class="plan ver">
+                <span class="cinta">El más completo</span>
+                <h3>Experto</h3>
+                <p class="para">Para cerrar la puerta por donde entran la mayoría de los ataques: los permisos de administrador.</p>
+                <div class="precio">Precio según el número de equipos<small>Incluye todo lo del plan Profesional.</small></div>
+                <ul>
+                    <li><span><b>Todo lo del plan Profesional</b></span></li>
+                    <li class="mas"><span><b>Política de administradores:</b> solo lo son quienes usted autoriza</span></li>
+                    <li class="mas"><span><b>Excepciones</b> por persona o por equipo</span></li>
+                    <li class="mas"><span><b>Cuenta de emergencia</b> en cada equipo, con contraseña propia que cambia sola</span></li>
+                </ul>
+                <a class="boton borde" href="https://wa.me/573193164027?text=Hola%2C%20quiero%20cotizar%20Argus%20Experto" target="_blank" rel="noopener">Cotizar Experto</a>
             </div>
         </div>
 
         <div class="tabla-caja ver">
             <table>
-                <thead><tr><th>Qué incluye</th><th>Estándar</th><th>Profesional</th></tr></thead>
+                <thead><tr><th>Qué incluye</th><th>Estándar</th><th>Profesional</th><th>Experto</th></tr></thead>
                 <tbody>
-                    <tr class="grupo"><td colspan="3">Vigilancia</td></tr>
-                    <tr><td>Panel, empresas y ficha de cada equipo</td><td class="si">✓</td><td class="si">✓</td></tr>
-                    <tr><td>Actualizaciones y fin de soporte</td><td class="si">✓</td><td class="si">✓</td></tr>
-                    <tr><td>Vulnerabilidades que se están atacando</td><td class="si">✓</td><td class="si">✓</td></tr>
-                    <tr><td>Antivirus, cifrado, firewall y copias</td><td class="si">✓</td><td class="si">✓</td></tr>
-                    <tr><td>Ataques de las últimas 24 horas</td><td class="si">✓</td><td class="si">✓</td></tr>
-                    <tr><td>Hardware, experiencia y vida útil</td><td class="si">✓</td><td class="si">✓</td></tr>
-                    <tr><td>Control de inteligencia artificial</td><td class="si">✓</td><td class="si">✓</td></tr>
-                    <tr><td>Alertas por correo e informes en PDF</td><td class="si">✓</td><td class="si">✓</td></tr>
-                    <tr><td>Buscador de todo Argus</td><td class="si">✓</td><td class="si">✓</td></tr>
-                    <tr class="grupo"><td colspan="3">Atención a los usuarios</td></tr>
-                    <tr><td>Mesa de ayuda desde cada equipo</td><td class="no">—</td><td class="si">✓</td></tr>
-                    <tr><td>Soporte remoto con un clic</td><td class="no">—</td><td class="si">✓</td></tr>
-                    <tr><td>Asistente de IA</td><td class="no">—</td><td class="si">✓</td></tr>
+                    <tr class="grupo"><td colspan="4">Vigilancia</td></tr>
+                    <tr><td>Panel, empresas y ficha de cada equipo</td><td class="si">✓</td><td class="si">✓</td><td class="si">✓</td></tr>
+                    <tr><td>Actualizaciones y fin de soporte</td><td class="si">✓</td><td class="si">✓</td><td class="si">✓</td></tr>
+                    <tr><td>Vulnerabilidades que se están atacando</td><td class="si">✓</td><td class="si">✓</td><td class="si">✓</td></tr>
+                    <tr><td>Antivirus, cifrado, firewall y copias</td><td class="si">✓</td><td class="si">✓</td><td class="si">✓</td></tr>
+                    <tr><td>Ataques de las últimas 24 horas</td><td class="si">✓</td><td class="si">✓</td><td class="si">✓</td></tr>
+                    <tr><td>Hardware, experiencia y vida útil</td><td class="si">✓</td><td class="si">✓</td><td class="si">✓</td></tr>
+                    <tr><td>Internet de cada sede y aviso si se cae</td><td class="si">✓</td><td class="si">✓</td><td class="si">✓</td></tr>
+                    <tr><td>Central telefónica</td><td class="si">✓</td><td class="si">✓</td><td class="si">✓</td></tr>
+                    <tr><td>Hoja de vida y claves de BitLocker</td><td class="si">✓</td><td class="si">✓</td><td class="si">✓</td></tr>
+                    <tr><td>Control de inteligencia artificial</td><td class="si">✓</td><td class="si">✓</td><td class="si">✓</td></tr>
+                    <tr><td>Alertas por correo e informes en PDF</td><td class="si">✓</td><td class="si">✓</td><td class="si">✓</td></tr>
+                    <tr><td>Buscador de todo Argus</td><td class="si">✓</td><td class="si">✓</td><td class="si">✓</td></tr>
+                    <tr class="grupo"><td colspan="4">Responder</td></tr>
+                    <tr><td>Incidentes y aislar un equipo</td><td class="si">✓</td><td class="si">✓</td><td class="si">✓</td></tr>
+                    <tr><td>Actualizar antivirus y Windows a distancia</td><td class="si">✓</td><td class="si">✓</td><td class="si">✓</td></tr>
+                    <tr><td>Mantenimiento del equipo</td><td class="si">✓</td><td class="si">✓</td><td class="si">✓</td></tr>
+                    <tr><td>Rendimiento en vivo</td><td class="si">✓</td><td class="si">✓</td><td class="si">✓</td></tr>
+                    <tr><td>Firewall administrado desde Argus</td><td class="si">✓</td><td class="si">✓</td><td class="si">✓</td></tr>
+                    <tr class="grupo"><td colspan="4">Atención a los usuarios y gestión</td></tr>
+                    <tr><td>Mesa de ayuda desde cada equipo</td><td class="no">—</td><td class="si">✓</td><td class="si">✓</td></tr>
+                    <tr><td>Soporte remoto con un clic</td><td class="no">—</td><td class="si">✓</td><td class="si">✓</td></tr>
+                    <tr><td>Asistente de IA y análisis con IA</td><td class="no">—</td><td class="si">✓</td><td class="si">✓</td></tr>
+                    <tr><td>Cumplimiento (BASC, OEA)</td><td class="no">—</td><td class="si">✓</td><td class="si">✓</td></tr>
+                    <tr><td>Costos de TI y licencias</td><td class="no">—</td><td class="si">✓</td><td class="si">✓</td></tr>
+                    <tr class="grupo"><td colspan="4">Control de administradores</td></tr>
+                    <tr><td>Política de administradores y excepciones</td><td class="no">—</td><td class="no">—</td><td class="si">✓</td></tr>
+                    <tr><td>Cuenta de emergencia en cada equipo</td><td class="no">—</td><td class="no">—</td><td class="si">✓</td></tr>
                 </tbody>
             </table>
         </div>
@@ -692,7 +863,7 @@ footer a:hover { color: var(--naranja); }
             <div class="ver"><b>Solo conexiones salientes</b><span>El agente nunca abre puertos en sus equipos: es él quien se comunica con Argus, siempre cifrado.</span></div>
             <div class="ver"><b>Datos separados por empresa</b><span>La información de cada organización está aislada: nadie más puede verla.</span></div>
             <div class="ver"><b>Todo queda registrado</b><span>Un registro de auditoría guarda quién hizo qué y cuándo, y no se puede alterar sin que se note.</span></div>
-            <div class="ver"><b>Sin leer sus archivos</b><span>Argus mira el estado de los equipos, no el contenido de documentos, correos ni conversaciones.</span></div>
+            <div class="ver"><b>Sin leer sus archivos</b><span>Argus mira el estado de los equipos, no el contenido de documentos, correos ni conversaciones. Las claves que guarda van cifradas.</span></div>
         </div>
     </div>
 </section>
@@ -709,7 +880,8 @@ footer a:hover { color: var(--naranja); }
             <details class="ver"><summary>¿El agente vuelve lentos los equipos?</summary><p>No. Trabaja en segundo plano, usa muy pocos recursos y no interrumpe al usuario.</p></details>
             <details class="ver"><summary>¿Argus puede ver lo que hacen mis empleados?</summary><p>Argus vigila el estado de los equipos, no su contenido: no lee archivos, correos ni conversaciones. El análisis de uso de equipos mide cuánto se usa cada equipo y con qué aplicaciones, nunca el contenido. La empresa solo ve esos datos después de aceptar el acuerdo de tratamiento de datos y encender el módulo.</p></details>
             <details class="ver"><summary>¿Sirve si ya tengo antivirus y firewall?</summary><p>Sí, y es lo ideal. Argus no los reemplaza: revisa que estén funcionando en todos los equipos y junta en un solo lugar lo que cada uno detecta.</p></details>
-            <details class="ver"><summary>¿Puedo empezar con Estándar y pasar después a Profesional?</summary><p>Sí. El cambio se hace sin reinstalar nada: las funciones del plan Profesional se activan sobre los mismos equipos.</p></details>
+            <details class="ver"><summary>¿Argus puede cambiar cosas en mis equipos?</summary><p>Solo cuando alguien con permiso lo pide desde Argus (aislar un equipo, actualizar, dar mantenimiento) o cuando su empresa activa una regla, como bloquear una IA no autorizada, bloquear la pantalla por inactividad o la política de administradores del plan Experto. Cada acción queda en la auditoría con quién la pidió. Los servidores no se apagan, reinician ni aíslan desde un botón.</p></details>
+            <details class="ver"><summary>¿Puedo empezar con Estándar y pasar después a otro plan?</summary><p>Sí. El cambio se hace sin reinstalar nada: las funciones del plan Profesional o Experto se activan sobre los mismos equipos.</p></details>
             <details class="ver"><summary>¿Quién me acompaña en la instalación?</summary><p>El equipo de Tecnología Naranja Digital, en Colombia y en español. Lo acompañamos a instalar, a conectar sus equipos y a leer los primeros informes.</p></details>
         </div>
     </div>
