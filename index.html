@@ -110,6 +110,7 @@ section { padding: 88px 0; }
 
 /* Tarjetas de lo que vigila. */
 .rejilla { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 44px; }
+.rejilla.dos { grid-template-columns: 1fr 1fr; }
 .tarjeta { background: var(--tarjeta); border: 1px solid var(--linea); border-top: 3px solid var(--c, var(--naranja)); border-radius: var(--radio); padding: 24px; transition: transform .15s, border-color .15s; }
 .tarjeta:hover { transform: translateY(-3px); border-color: #3A434E; border-top-color: var(--c, var(--naranja)); }
 .tarjeta .icono { width: 42px; height: 42px; border-radius: 10px; display: grid; place-items: center; background: color-mix(in srgb, var(--c, var(--naranja)) 16%, transparent); color: var(--c, var(--naranja)); margin-bottom: 14px; }
@@ -220,7 +221,7 @@ footer a:hover { color: var(--naranja); }
 }
 @media (max-width: 600px) {
     body { font-size: 16px; }
-    .preguntas-rejilla, .seguro, .rejilla { grid-template-columns: 1fr; }
+    .preguntas-rejilla, .seguro, .rejilla, .rejilla.dos { grid-template-columns: 1fr; }
     .fila.tres { grid-template-columns: 1fr 1fr; } .fila.tres .t:last-child { grid-column: 1 / -1; }
     .fila.dos { grid-template-columns: 1fr; }
     .acciones .boton { flex: 1 1 100%; }
@@ -403,7 +404,7 @@ footer a:hover { color: var(--naranja); }
             <article class="tarjeta ver" style="--c: var(--morado)">
                 <div class="icono"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="8" width="14" height="11" rx="2"/><path d="M12 4v4M9 13h.01M15 13h.01M9.5 16h5"/></svg></div>
                 <h3>Control de inteligencia artificial</h3>
-                <p>Vea qué servicios de IA se usan en la empresa y bloquee los que no autoriza, para que la información confidencial no salga sin control.</p>
+                <p>Vea qué servicios de IA se usan en la empresa y, con el plan Experto, bloquee los que no autoriza, para que la información confidencial no salga sin control.</p>
             </article>
             <article class="tarjeta ver" style="--c: var(--naranja)">
                 <div class="icono"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5M10 13h6M10 17h6"/></svg></div>
@@ -526,10 +527,10 @@ footer a:hover { color: var(--naranja); }
             <div class="ver">
                 <span class="etiqueta">Inteligencia artificial bajo control</span>
                 <h2>Decida qué IA se usa en su empresa</h2>
-                <p class="sub" style="margin-top:14px">Sus empleados ya usan asistentes de inteligencia artificial. Argus le muestra cuáles y le deja bloquear los que no ha autorizado.</p>
+                <p class="sub" style="margin-top:14px">Sus empleados ya usan asistentes de inteligencia artificial. Argus le muestra cuáles y, con el plan Experto, le deja bloquear los que no ha autorizado.</p>
                 <ul class="puntos">
                     <li><span><b>Qué se usa y en cuántos equipos,</b> sin ver conversaciones ni nombres de personas.</span></li>
-                    <li><span><b>Bloqueo por servicio</b> en los navegadores y en las aplicaciones de escritorio, con un aviso claro al empleado.</span></li>
+                    <li><span><b>Bloqueo por servicio</b> en los navegadores y en las aplicaciones de escritorio, con un aviso claro al empleado (plan Experto).</span></li>
                     <li><span><b>Excepciones</b> para los equipos o las áreas que sí lo necesitan.</span></li>
                 </ul>
             </div>
@@ -561,7 +562,7 @@ footer a:hover { color: var(--naranja); }
                 <h2>Cuando algo pasa, actúe desde Argus</h2>
                 <p class="sub" style="margin-top:14px">Ver el problema es la mitad del trabajo. Desde la ficha de cada equipo, quien tiene permiso lo resuelve sin desplazarse ni instalar nada más.</p>
                 <ul class="puntos">
-                    <li><span><b>Aislar un equipo con un clic.</b> Si un computador parece comprometido, queda sin red salvo Argus y el soporte remoto, aunque tenga otro antivirus o firewall. Se devuelve igual de fácil.</span></li>
+                    <li><span><b>Aislar un equipo con un clic</b> (plan Experto). Si un computador parece comprometido, queda sin red salvo Argus y el soporte remoto, aunque tenga otro antivirus o firewall. Se devuelve igual de fácil.</span></li>
                     <li><span><b>Incidentes ordenados.</b> Lo que detectan el antivirus, el firewall y Windows se agrupa en incidentes con lo que pasó, en qué equipo y qué hacer.</span></li>
                     <li><span><b>Actualizar a distancia.</b> Firmas del antivirus y actualizaciones críticas y de seguridad de Windows, sin esperar a que el usuario lo haga.</span></li>
                     <li><span><b>Mantenimiento del equipo.</b> Limpieza, revisión del disco y reparación de Windows por pasos, con el resultado de cada uno.</span></li>
@@ -646,7 +647,7 @@ footer a:hover { color: var(--naranja); }
             <h2>Además de vigilar, resuelva</h2>
             <p class="sub" style="margin-top:14px">El plan Profesional suma a todo lo anterior las herramientas para atender a sus usuarios sin salir de Argus.</p>
         </div>
-        <div class="rejilla">
+        <div class="rejilla dos">
             <article class="tarjeta ver">
                 <div class="icono"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 13a8 8 0 0116 0"/><rect x="2.5" y="13" width="4" height="6" rx="1.5"/><rect x="17.5" y="13" width="4" height="6" rx="1.5"/><path d="M19.5 19c0 1.5-2 2.5-5 2.5"/></svg></div>
                 <h3>Mesa de ayuda</h3>
@@ -671,19 +672,8 @@ footer a:hover { color: var(--naranja); }
                     </div>
                 </div>
             </article>
-            <article class="tarjeta ver">
-                <div class="icono"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.8 4.7L18.5 9.5l-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8L12 3zM18.5 15l.9 2.1 2.1.9-2.1.9-.9 2.1-.9-2.1-2.1-.9 2.1-.9.9-2.1z"/></svg></div>
-                <h3>Asistente de IA</h3>
-                <p>Pregúntele a Argus como a un técnico: «¿qué es lo más urgente?». Responde con los datos de sus equipos y un enlace a cada uno. Solo lee: no cambia nada.</p>
-                <div class="maqueta" style="margin-top:18px;box-shadow:none">
-                    <div class="maqueta-cuerpo chat">
-                        <div class="burbuja mia">¿Qué es lo más urgente hoy?</div>
-                        <div class="burbuja">Actualice el navegador de <b style="color:var(--naranja)">PC-CONTABILIDAD-02</b>: tiene una falla que ya se está atacando. Después, 3 equipos sin cifrado de disco.</div>
-                    </div>
-                </div>
-            </article>
         </div>
-        <div class="rejilla" style="margin-top:16px">
+        <div class="rejilla dos" style="margin-top:16px">
             <article class="tarjeta ver" style="--c: var(--verde)">
                 <div class="icono"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3 8-8"/><path d="M20 12v7a2 2 0 01-2 2H6a2 2 0 01-2-2V5a2 2 0 012-2h9"/></svg></div>
                 <h3>Cumplimiento</h3>
@@ -693,11 +683,6 @@ footer a:hover { color: var(--naranja); }
                 <div class="icono"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/></svg></div>
                 <h3>Costos de TI</h3>
                 <p>Presupuesto de tecnología y licencias, como Microsoft 365, con lo que dicen las facturas: cuánto cuesta cada cosa, por empresa y por mes.</p>
-            </article>
-            <article class="tarjeta ver" style="--c: var(--morado)">
-                <div class="icono"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3M8 11h6M11 8v6"/></svg></div>
-                <h3>Análisis con IA</h3>
-                <p>Los registros de eventos de Windows, los ataques y el rendimiento de un equipo, explicados en español: qué pasó, qué tan grave es y qué hacer.</p>
             </article>
         </div>
     </div>
@@ -709,13 +694,16 @@ footer a:hover { color: var(--naranja); }
         <div class="bloque">
             <div class="ver">
                 <span class="etiqueta">Plan Experto</span>
-                <h2>Nadie es administrador de su equipo sin que usted lo decida</h2>
-                <p class="sub" style="margin-top:14px">La mayoría de los ataques necesitan permisos de administrador. El plan Experto suma a todo lo de Profesional el control de esos permisos en cada computador.</p>
+                <h2>La seguridad que actúa, con inteligencia artificial</h2>
+                <p class="sub" style="margin-top:14px">Estándar ve y avisa, Profesional atiende y Experto actúa: suma a todo lo de Profesional las acciones que detienen un ataque y un asistente que le explica qué está pasando.</p>
                 <ul class="puntos">
-                    <li><span><b>Política de administradores.</b> Usted dice quién puede ser administrador. Si alguien más lo es, Argus lo pasa a usuario estándar sin interrumpir su trabajo, y si se vuelve a poner, lo corrige.</span></li>
-                    <li><span><b>Excepciones con nombre propio.</b> Para la persona o el equipo que de verdad lo necesita, y se pueden quitar en cualquier momento.</span></li>
-                    <li><span><b>Cuenta de emergencia.</b> Cada equipo tiene una cuenta de administrador propia de Argus, con una contraseña distinta que cambia sola. Su técnico la consulta cuando la necesita.</span></li>
-                    <li><span><b>Todo registrado.</b> Quién pasó a estándar, cuándo y quién devolvió un permiso, en la auditoría.</span></li>
+                    <li><span><b>Aislar un equipo.</b> Con un clic queda sin red salvo Argus y el soporte remoto. Se devuelve igual de fácil.</span></li>
+                    <li><span><b>Defensa automática.</b> Aplica sola las actualizaciones de seguridad de Windows y las firmas del antivirus que faltan, por etapas y en el horario que usted define.</span></li>
+                    <li><span><b>Respuesta a amenazas.</b> Cada incidente trae sus acciones: analizar el equipo, aislarlo y cerrar el caso.</span></li>
+                    <li><span><b>Bloqueo de aplicaciones y de IA.</b> Por categorías, con un aviso claro al empleado y excepciones para quien sí lo necesita.</span></li>
+                    <li><span><b>Administradores bajo control.</b> Usted dice quién puede ser administrador de cada equipo; los demás pasan a usuario estándar sin interrumpir su trabajo.</span></li>
+                    <li><span><b>Cuenta de emergencia.</b> Cada equipo tiene una cuenta de administrador propia de Argus, con una contraseña distinta que cambia sola.</span></li>
+                    <li><span><b>Consola de PowerShell.</b> Su técnico ejecuta comandos en el equipo desde Argus, y cada sesión queda registrada.</span></li>
                 </ul>
             </div>
             <div class="ver">
@@ -735,6 +723,24 @@ footer a:hover { color: var(--naranja); }
                 </div>
                 <p class="demo">Datos de demostración.</p>
             </div>
+        </div>
+        <div class="rejilla dos">
+            <article class="tarjeta ver">
+                <div class="icono"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.8 4.7L18.5 9.5l-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8L12 3zM18.5 15l.9 2.1 2.1.9-2.1.9-.9 2.1-.9-2.1-2.1-.9 2.1-.9.9-2.1z"/></svg></div>
+                <h3>Asistente de IA</h3>
+                <p>Pregúntele a Argus como a un técnico: «¿qué es lo más urgente?». Responde con los datos de sus equipos y un enlace a cada uno. Solo lee: no cambia nada.</p>
+                <div class="maqueta" style="margin-top:18px;box-shadow:none">
+                    <div class="maqueta-cuerpo chat">
+                        <div class="burbuja mia">¿Qué es lo más urgente hoy?</div>
+                        <div class="burbuja">Actualice el navegador de <b style="color:var(--naranja)">PC-CONTABILIDAD-02</b>: tiene una falla que ya se está atacando. Después, 3 equipos sin cifrado de disco.</div>
+                    </div>
+                </div>
+            </article>
+            <article class="tarjeta ver" style="--c: var(--morado)">
+                <div class="icono"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3M8 11h6M11 8v6"/></svg></div>
+                <h3>Análisis con IA</h3>
+                <p>Los registros de eventos de Windows, los ataques y el rendimiento de un equipo, explicados en español: qué pasó, qué tan grave es y qué hacer.</p>
+            </article>
         </div>
     </div>
 </section>
@@ -763,7 +769,7 @@ footer a:hover { color: var(--naranja); }
         <div class="centro ver">
             <span class="etiqueta">Planes</span>
             <h2>Elija cómo quiere cuidar sus equipos</h2>
-            <p class="sub" style="margin-top:14px">Los tres planes vigilan todo su parque y le dejan actuar. El Profesional suma la atención a sus usuarios y el Experto, el control de los administradores.</p>
+            <p class="sub" style="margin-top:14px">Los tres planes vigilan todo su parque y le avisan a tiempo. El Profesional suma la atención a sus usuarios y el Experto, la seguridad que actúa y la inteligencia artificial.</p>
         </div>
         <div class="planes">
             <div class="plan ver">
@@ -774,10 +780,10 @@ footer a:hover { color: var(--naranja); }
                     <li><span><b>Panel completo</b> de computadores, servidores, firewalls, internet y sitios web</span></li>
                     <li><span><b>Actualizaciones, fin de soporte y vulnerabilidades</b> que se están atacando</span></li>
                     <li><span><b>Protección:</b> antivirus, cifrado, firewall y copias de seguridad</span></li>
-                    <li><span><b>Ataques e incidentes,</b> y aislar un equipo con un clic</span></li>
+                    <li><span><b>Ataques e incidentes,</b> con aviso por correo</span></li>
                     <li><span><b>Actualizar, dar mantenimiento y medir el rendimiento</b> a distancia</span></li>
                     <li><span><b>Hardware, experiencia, tiempo perdido y vida útil</b></span></li>
-                    <li><span><b>Control de inteligencia artificial</b></span></li>
+                    <li><span><b>Uso de inteligencia artificial:</b> qué se usa y en qué equipos</span></li>
                     <li><span><b>Alertas, resumen semanal e informe mensual</b> en PDF</span></li>
                     <li><span><b>Usuarios con roles</b> y registro de auditoría</span></li>
                 </ul>
@@ -792,8 +798,6 @@ footer a:hover { color: var(--naranja); }
                     <li><span><b>Todo lo del plan Estándar</b></span></li>
                     <li class="mas"><span><b>Mesa de ayuda</b> desde el equipo de cada empleado, con capturas y seguimiento de casos</span></li>
                     <li class="mas"><span><b>Soporte remoto</b> con un clic, contraseña gestionada y cada conexión registrada</span></li>
-                    <li class="mas"><span><b>Asistente de IA</b> que responde preguntas sobre sus equipos</span></li>
-                    <li class="mas"><span><b>Análisis con IA</b> de eventos, ataques y rendimiento</span></li>
                     <li class="mas"><span><b>Cumplimiento:</b> reglas de seguridad aceptadas en cada equipo</span></li>
                     <li class="mas"><span><b>Costos de TI</b> y licencias</span></li>
                 </ul>
@@ -802,13 +806,16 @@ footer a:hover { color: var(--naranja); }
             <div class="plan ver">
                 <span class="cinta">El más completo</span>
                 <h3>Experto</h3>
-                <p class="para">Para cerrar la puerta por donde entran la mayoría de los ataques: los permisos de administrador.</p>
+                <p class="para">Para detener los ataques desde Argus y entender lo que pasa con ayuda de la inteligencia artificial.</p>
                 <div class="precio">Precio según el número de equipos<small>Incluye todo lo del plan Profesional.</small></div>
                 <ul>
                     <li><span><b>Todo lo del plan Profesional</b></span></li>
-                    <li class="mas"><span><b>Política de administradores:</b> solo lo son quienes usted autoriza</span></li>
-                    <li class="mas"><span><b>Excepciones</b> por persona o por equipo</span></li>
-                    <li class="mas"><span><b>Cuenta de emergencia</b> en cada equipo, con contraseña propia que cambia sola</span></li>
+                    <li class="mas"><span><b>Aislar un equipo</b> de la red con un clic</span></li>
+                    <li class="mas"><span><b>Defensa automática</b> y respuesta a amenazas</span></li>
+                    <li class="mas"><span><b>Bloqueo</b> de aplicaciones y de IA no autorizadas</span></li>
+                    <li class="mas"><span><b>Política de administradores</b> y cuenta de emergencia en cada equipo</span></li>
+                    <li class="mas"><span><b>Consola de PowerShell</b> con cada sesión registrada</span></li>
+                    <li class="mas"><span><b>Asistente de IA</b> y análisis con IA de eventos, ataques y rendimiento</span></li>
                 </ul>
                 <a class="boton borde" href="https://wa.me/573193164027?text=Hola%2C%20quiero%20cotizar%20Argus%20Experto" target="_blank" rel="noopener">Cotizar Experto</a>
             </div>
@@ -828,11 +835,11 @@ footer a:hover { color: var(--naranja); }
                     <tr><td>Internet de cada sede y aviso si se cae</td><td class="si">✓</td><td class="si">✓</td><td class="si">✓</td></tr>
                     <tr><td>Central telefónica</td><td class="si">✓</td><td class="si">✓</td><td class="si">✓</td></tr>
                     <tr><td>Hoja de vida y claves de BitLocker</td><td class="si">✓</td><td class="si">✓</td><td class="si">✓</td></tr>
-                    <tr><td>Control de inteligencia artificial</td><td class="si">✓</td><td class="si">✓</td><td class="si">✓</td></tr>
+                    <tr><td>Uso de inteligencia artificial: ver y avisar</td><td class="si">✓</td><td class="si">✓</td><td class="si">✓</td></tr>
                     <tr><td>Alertas por correo e informes en PDF</td><td class="si">✓</td><td class="si">✓</td><td class="si">✓</td></tr>
                     <tr><td>Buscador de todo Argus</td><td class="si">✓</td><td class="si">✓</td><td class="si">✓</td></tr>
                     <tr class="grupo"><td colspan="4">Responder</td></tr>
-                    <tr><td>Incidentes y aislar un equipo</td><td class="si">✓</td><td class="si">✓</td><td class="si">✓</td></tr>
+                    <tr><td>Incidentes de seguridad, con sus avisos</td><td class="si">✓</td><td class="si">✓</td><td class="si">✓</td></tr>
                     <tr><td>Actualizar antivirus y Windows a distancia</td><td class="si">✓</td><td class="si">✓</td><td class="si">✓</td></tr>
                     <tr><td>Mantenimiento del equipo</td><td class="si">✓</td><td class="si">✓</td><td class="si">✓</td></tr>
                     <tr><td>Rendimiento en vivo</td><td class="si">✓</td><td class="si">✓</td><td class="si">✓</td></tr>
@@ -840,12 +847,17 @@ footer a:hover { color: var(--naranja); }
                     <tr class="grupo"><td colspan="4">Atención a los usuarios y gestión</td></tr>
                     <tr><td>Mesa de ayuda desde cada equipo</td><td class="no">—</td><td class="si">✓</td><td class="si">✓</td></tr>
                     <tr><td>Soporte remoto con un clic</td><td class="no">—</td><td class="si">✓</td><td class="si">✓</td></tr>
-                    <tr><td>Asistente de IA y análisis con IA</td><td class="no">—</td><td class="si">✓</td><td class="si">✓</td></tr>
                     <tr><td>Cumplimiento (BASC, OEA)</td><td class="no">—</td><td class="si">✓</td><td class="si">✓</td></tr>
                     <tr><td>Costos de TI y licencias</td><td class="no">—</td><td class="si">✓</td><td class="si">✓</td></tr>
-                    <tr class="grupo"><td colspan="4">Control de administradores</td></tr>
+                    <tr class="grupo"><td colspan="4">Seguridad que actúa e inteligencia artificial</td></tr>
+                    <tr><td>Aislar un equipo de la red</td><td class="no">—</td><td class="no">—</td><td class="si">✓</td></tr>
+                    <tr><td>Defensa automática</td><td class="no">—</td><td class="no">—</td><td class="si">✓</td></tr>
+                    <tr><td>Respuesta a amenazas desde cada incidente</td><td class="no">—</td><td class="no">—</td><td class="si">✓</td></tr>
+                    <tr><td>Bloqueo de aplicaciones y de IA no autorizadas</td><td class="no">—</td><td class="no">—</td><td class="si">✓</td></tr>
                     <tr><td>Política de administradores y excepciones</td><td class="no">—</td><td class="no">—</td><td class="si">✓</td></tr>
                     <tr><td>Cuenta de emergencia en cada equipo</td><td class="no">—</td><td class="no">—</td><td class="si">✓</td></tr>
+                    <tr><td>Consola de PowerShell en los equipos</td><td class="no">—</td><td class="no">—</td><td class="si">✓</td></tr>
+                    <tr><td>Asistente de IA y análisis con IA</td><td class="no">—</td><td class="no">—</td><td class="si">✓</td></tr>
                 </tbody>
             </table>
         </div>
